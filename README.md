@@ -23,7 +23,7 @@ Dedicated to building robust, scalable systems with clean architecture and seaml
   - Transitioning to **Modular Layered Architecture** for enterprise-grade scalability.
   - Strict DB-to-Dart mapping for precision in financial calculations.
   - Comprehensive design documentation using **Miro** and **ERDCloud**.
-- **Tech Stack:** Flutter, Dart, SQLite, GetX, fl_chart.
+- **Tech Stack:** Flutter, Dart, SQLite, GetX, Provider, fl_chart.
 
 ---
 
