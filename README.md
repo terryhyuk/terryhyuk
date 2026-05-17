@@ -5,7 +5,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=02569B&height=180&section=header&text=TERRY%20YOON&fontSize=40" />
 
 🌱 **Detail-Oriented QA Engineer with a Developer’s Mindset** 📱🔍  
-Dedicated to systemic defect detection, runtime data integrity, and robust software quality assurance.
+Focused on defect detection, runtime data integrity, and software quality assurance in mobile applications.
 
 [![Gmail Badge](https://img.shields.io/badge/Gmail-yellow?style=flat-square&logo=Gmail&logoColor=white&link=mailto:yonghyuk.terry.yoon@gmail.com)](mailto:yonghyuk.terry.yoon@gmail.com)
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yonghyuk-yoon)](https://www.linkedin.com/in/yonghyuk-yoon)
