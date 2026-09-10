@@ -1,11 +1,11 @@
-# Terry Yoon – QA Engineer (Mobile & Web)
+# Terry Yoon – Software Developer
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=02569B&height=180&section=header&text=TERRY%20YOON&fontSize=40" />
 
-🌱 **Detail-Oriented QA Engineer with a Developer’s Mindset** 📱🔍  
-Focused on defect detection, runtime data integrity, and software quality assurance in mobile applications.
+🌱 **Career-Changing Developer | Mobile & Web Development** 📱💻  
+Building practical applications with Flutter and expanding into React and backend development.
 
 [![Gmail Badge](https://img.shields.io/badge/Gmail-yellow?style=flat-square&logo=Gmail&logoColor=white&link=mailto:yonghyuk.terry.yoon@gmail.com)](mailto:yonghyuk.terry.yoon@gmail.com)
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/yonghyuk-yoon)](https://www.linkedin.com/in/yonghyuk-yoon)
@@ -14,57 +14,124 @@ Focused on defect detection, runtime data integrity, and software quality assura
 
 ---
 
-## 🚀 FEATURED PROJECT & QA CASE STUDY
+## 👋 About Me
 
-### [**🐷 Piggy Log - Smart Personal Ledger**](https://github.com/terryhyuk/piggy_log) 💰
-**Primary Portfolio Project | Full-Cycle Development & Rigorous QA Auditing**
+I’m a career-changing developer with a background in operations and education business.
 
-> 📑 **CRITICAL ARTIFACT**: **[Read My 13+ QA & Technical Troubleshooting Log](https://github.com/terryhyuk/piggy_log/blob/main/QA_TROUBLESHOOTING.md)** > *A detailed engineering registry documenting automated/manual defect reproduction, root cause analysis (RCA), and regression check pipelines.*
+After several years in operations, I transitioned into software development and completed intensive training in Python, Flutter, web development, databases, and machine learning.
 
-- **QA & Engineering Highlights:**
-  - Designed and executed 100+ comprehensive manual test scenarios covering multilingual localized environments (EN/KO/JP/TH).
-  - Refactored state management architecture from GetX to Provider to resolve complex async synchronization bugs and optimize layout rebuild timing.
-  - Audited SQLite local database schema states to maintain zero-loss relational data integrity and enforce zero-decimal locale logic.
-- **Tech Stack:** Flutter, Dart, SQLite, GetX, Provider, fl_chart, Android Profiler, Xcode Tools.
+I have built and published mobile applications with Flutter and am currently expanding my experience into React and full-stack web development.
+
+My background has taught me to think beyond code — understanding requirements, structuring data, considering user flows, and turning ideas into practical products.
 
 ---
 
-## 🛠️ ADDITIONAL PROJECTS (Codebase & Testing Exposure)
+## 🚀 Featured Projects
 
-> *Key projects developed during an intensive software engineering program, demonstrating the technical capacity to audit architecture, REST APIs, and multi-platform layouts:*
+### 🐷 [Piggy Log](https://github.com/terryhyuk/piggy_log)
 
-- [**Lucky Depot - Admin Web & Logistics System**](https://github.com/terryhyuk/LuckDepot) 📦
-  - **QA Focus:** Conducted front-end UI/UX responsiveness audits on Flutter Web layouts and **validated RESTful API integration/endpoint stability utilizing Postman**.
-  - **Tech Stack:** Flutter Web, Dart, Hive, PostgreSQL, Docker, Postman.
+**Released Mobile Application | Flutter + SQLite**
 
-- [**HanGang-Mate**](https://github.com/terryhyuk/HanGang_Mate) 🌊
-  - **QA Focus:** Analyzed core data metrics and verified parking congestion machine learning prediction models to ensure algorithmic logic consistency and data mapping precision.
-  - **Tech Stack:** Flutter, Python, FastAPI, Firebase, scikit-learn.
+A personal expense tracking application published on both the App Store and Google Play.
 
-- [**CalmLake**](https://github.com/terryhyuk/calmlake) 🧘‍♂️  
-  Mobile app for meditation and relaxation featuring intuitive UI/UX components.
+- Built with Flutter and SQLite
+- Started with Hive and later migrated to SQLite as the data structure became more complex
+- Refactored state management from GetX to Provider
+- Supports English, Korean, Japanese, and Thai
+- Includes data backup and restore features
+- Tested and maintained through development and release
 
-- [**Musteat Place**](https://github.com/terryhyuk/musteatplace) 🍴  
-  Social sharing platform for curated restaurant recommendations.
+📑 [QA & Technical Troubleshooting Log](https://github.com/terryhyuk/piggy_log/blob/main/QA_TROUBLESHOOTING.md)
 
-- [**Subway Digital Poster Ad**](https://github.com/terryhyuk/Subway-Digital-Poster-Ad) 🍏 (**Swift**)  
-  Predictive analytics exploration app ensuring logic consistency across iOS/Swift components.
+---
 
-- [**Todo List - 오늘잊은거없나**](https://github.com/glgl-1/todo_android) ✅  
-  To-do list application with localized reminder notifications.
+### 🌐 [Personal Portfolio & Project Hub](https://github.com/terryhyuk/my_portfolio)
+
+**Full-Stack Web Application | React + FastAPI + PostgreSQL**
+
+A portfolio website built to showcase and manage my development projects.
+
+- React frontend with JavaScript
+- FastAPI backend with Python
+- PostgreSQL for project and portfolio data
+- JWT authentication for administrator access
+- Firebase Storage for project images
+- CRUD functionality for portfolio management
+- Frontend and backend deployed separately
+
+🔗 [Live Website](https://terryyoon.vercel.app/)
+
+---
+
+### 🧶 Stitch Log
+
+**Knitting & Crafting Companion | Flutter + SQLite + Provider**
+
+A mobile application designed to help users organize knitting and crafting projects, including patterns, yarns, accessories, and project progress.
+
+- Built with Flutter
+- SQLite for local project and inventory data
+- Provider for state management
+- PDF pattern workstation
+- Multi-language support
+- Light and dark themes
+- Designed as a commercial application
+
+🔒 Source code is private because this is being developed as a commercial product.
+
+[App Store](...) · [Google Play](...)
+
+---
+
+## 📚 Other Projects
+
+- [Lucky Depot](https://github.com/terryhyuk/LuckDepot) — Flutter Web-based logistics and admin project
+- [HanGang-Mate](https://github.com/terryhyuk/HanGang_Mate) — Flutter application with Python/FastAPI and machine learning
+- [CalmLake](https://github.com/terryhyuk/calmlake) — Mobile meditation and relaxation application
+- [Musteat Place](https://github.com/terryhyuk/musteatplace) — Restaurant recommendation application
+- [Subway Digital Poster Ad](https://github.com/terryhyuk/Subway-Digital-Poster-Ad) — Swift/iOS project
+- [Todo List](https://github.com/glgl-1/todo_android) — Android to-do list application
 
 ---
 
 ## 💻 Technical Skills
 
-**Testing & Quality Assurance** <img src="https://img.shields.io/badge/Manual_Testing-4CAF50?style=for-the-badge"/> <img src="https://img.shields.io/badge/Regression_Testing-2196F3?style=for-the-badge"/> <img src="https://img.shields.io/badge/Edge_Case_Testing-FF9800?style=for-the-badge"/> <img src="https://img.shields.io/badge/API_Testing_(Postman)-FF6C37?style=for-the-badge&logo=postman&logoColor=white"/>
+### Frontend & Mobile
+- Flutter
+- Dart
+- React
+- JavaScript
+- Swift
 
-**Languages** <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/> <img src="https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+### Backend
+- Python
+- FastAPI
 
-**Database & System Integrity** <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=white"/> <img src="https://img.shields.io/badge/Hive-FFC107?style=for-the-badge&logo=hive&logoColor=white"/>
+### Database & Storage
+- SQLite
+- PostgreSQL
+- Firebase
+- Hive
 
-**Tools & Agile Ecosystem** <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub_Issues-181717?style=for-the-badge&logo=github&logoColor=white"/> <img src="https://img.shields.io/badge/Xcode_Tools-147EFB?style=for-the-badge&logo=xcode&logoColor=white"/> <img src="https://img.shields.io/badge/Android_Profiler-3DDC84?style=for-the-badge&logo=android&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+### Testing & Development Tools
+- Manual Testing
+- Regression Testing
+- Edge Case Testing
+- Postman
+- GitHub Issues
+- Jira
+- Xcode Tools
+- Android Profiler
+- Git
 
 ---
 
-> "I am a QA-minded engineer who identifies systemic bottlenecks, uncovers hidden edge cases, and proactively verifies code stability for long-term production quality."
+## 🎯 What I’m Working On
+
+Currently improving my portfolio platform and exploring better ways to organize and present my mobile and web projects.
+
+I’m also continuing to build practical experience with React, backend development, and data-driven web applications through personal projects.
+
+---
+
+> **I focus on understanding the problem first, structuring the data and user flow, and then turning the idea into a working product.**
