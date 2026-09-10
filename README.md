@@ -79,9 +79,7 @@ A mobile application designed to help users organize knitting and crafting proje
 
 🔒 Source code is private because this is being developed as a commercial product.
 
-[App Store](https://apps.apple.com/ca/app/stitch-log-knit-tracker/id6759344785
-Stitch Log - Knit Tracker) · [Google Play](https://play.google.com/store/apps/details?id=com.terry.stitch_log&pcampaignid=web_share)
-
+[App Store](https://apps.apple.com/ca/app/stitch-log-knit-tracker/id6759344785) · [Google Play](https://play.google.com/store/apps/details?id=com.terry.stitch_log&pcampaignid=web_share)
 ---
 
 ## 📚 Other Projects
