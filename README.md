@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=02569B&height=180&section=header&text=TERRY%20YOON&fontSize=40&fontColor=FFFFFF" width="100%" />
 
-# Terry Yoon
+# Terry (Yonghyuk) Yoon
 
 **Mobile & Web Developer | Flutter · React · TypeScript · Python**
 
@@ -12,6 +12,7 @@ Building practical, maintainable, and user-focused software applications.
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yonghyuk.terry.yoon@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yonghyuk-yoon)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat-square&logo=vercel&logoColor=white)](https://terryyoon.vercel.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/terryhyuk)
 
 📍 Vancouver, BC, Canada | Open to relocation across Canada
 
@@ -23,11 +24,11 @@ Building practical, maintainable, and user-focused software applications.
 
 I'm a Mobile & Web Developer based in Vancouver, Canada, with hands-on experience building, publishing, and deploying mobile and full-stack web applications.
 
-I have published two mobile applications on both the App Store and Google Play and developed full-stack web projects using React, TypeScript, FastAPI, and PostgreSQL.
+I have published two mobile applications on both the App Store and Google Play and developed web applications using React, JavaScript, TypeScript, FastAPI, and PostgreSQL.
 
 Before transitioning into software development, I spent nearly seven years in education business operations, including team leadership and collaboration with web development teams.
 
-This experience shapes how I approach software development: understanding business requirements, organizing user workflows, designing data structures, and turning ideas into practical products.
+This experience shapes how I approach software development: understanding business requirements, organizing user workflows, designing data structures, and translating ideas into practical products.
 
 I'm particularly interested in:
 
@@ -42,16 +43,16 @@ I'm currently seeking junior software development opportunities in Canada.
 
 ## 🚀 Featured Projects
 
-| Project | Technology | Status |
+| Project | Technology | Links |
 | --- | --- | --- |
-| [DoTogether](https://github.com/terryhyuk/dotogether) | React, TypeScript, FastAPI, PostgreSQL | Deployed |
-| [Piggy Log](https://github.com/terryhyuk/piggy_log) | Flutter, Dart, SQLite, Provider | Published on iOS & Android |
-| Stitch Log | Flutter, Dart, SQLite, Provider | Published on iOS & Android |
-| [Personal Portfolio](https://github.com/terryhyuk/my_portfolio) | React, JavaScript, FastAPI, PostgreSQL | Deployed |
+| DoTogether | React, TypeScript, FastAPI, PostgreSQL | [GitHub](https://github.com/terryhyuk/dotogether) · [Live](https://dotogether-omega.vercel.app/) |
+| Piggy Log | Flutter, Dart, SQLite, Provider | [GitHub](https://github.com/terryhyuk/piggy_log) · [iOS](https://apps.apple.com/ca/app/piggy-log-money-tracker/id6757284836) · [Android](https://play.google.com/store/apps/details?id=com.terry.piggyLog) |
+| Stitch Log | Flutter, Dart, SQLite, Provider | [iOS](https://apps.apple.com/ca/app/stitch-log-knit-tracker/id6759344785) · [Android](https://play.google.com/store/apps/details?id=com.terry.stitch_log) |
+| Personal Portfolio | React, JavaScript, FastAPI, PostgreSQL | [GitHub](https://github.com/terryhyuk/my_portfolio) · [Live](https://terryyoon.vercel.app/) |
 
 ---
 
-### 📅 DoTogether
+### 📅 [DoTogether](https://github.com/terryhyuk/dotogether)
 
 **Collaborative Project Management Application**
 
@@ -62,7 +63,7 @@ I'm currently seeking junior software development opportunities in Canada.
 
 A calendar-based project management application designed to support personal task management and cross-department team collaboration.
 
-**Key Features**
+#### Key Features
 
 - Personal and collaborative project management
 - Calendar-based scheduling
@@ -71,7 +72,7 @@ A calendar-based project management application designed to support personal tas
 - Deadline extension requests and approval workflows
 - Real-time notifications using Server-Sent Events (SSE)
 
-**Engineering & Development**
+#### Engineering & Development
 
 - Relational database design and ERD planning
 - REST API architecture
@@ -86,14 +87,13 @@ I am continuing to review the codebase to strengthen my understanding of its arc
 
 **Deployment:** Vercel · Render · PostgreSQL
 
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/terryhyuk/dotogether)
-[![Live Demo](https://img.shields.io/badge/Live_Application-000000?style=flat-square&logo=vercel&logoColor=white)](https://dotogether-omega.vercel.app/)
+**Project Links:** [GitHub Repository](https://github.com/terryhyuk/dotogether) | [Live Application](https://dotogether-omega.vercel.app/)
 
 > Authentication is required to access the application.
 
 ---
 
-### 🐷 Piggy Log
+### 🐷 [Piggy Log](https://github.com/terryhyuk/piggy_log)
 
 **Personal Finance & Expense Tracking Application**
 
@@ -102,11 +102,11 @@ I am continuing to review the codebase to strengthen my understanding of its arc
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Provider](https://img.shields.io/badge/Provider-State_Management-02569B?style=flat-square)
 
-A personal finance application designed to help users manage income, expenses, budgets, and financial records.
+A multilingual personal finance application designed to help users manage income, expenses, budgets, and financial records.
 
-The application operates fully offline using SQLite, without a backend server or external database.
+The application operates fully offline using SQLite, without a backend server or REST API.
 
-**Key Features**
+#### Key Features
 
 - Income, expense, and recurring transaction management
 - Budget management and financial dashboards
@@ -115,9 +115,9 @@ The application operates fully offline using SQLite, without a backend server or
 - Local database backup and restore
 - English, Korean, Japanese, and Thai localization
 
-**Engineering & Development**
+#### Engineering & Development
 
-- Relational database schema design
+- Relational SQLite database schema design
 - Migration from Hive to SQLite
 - State management refactoring from GetX to Provider
 - Separation of UI, business logic, and data access
@@ -125,11 +125,14 @@ The application operates fully offline using SQLite, without a backend server or
 - Technical troubleshooting and QA documentation
 - Mobile application publishing and maintenance
 
-**Published on both iOS and Android.**
+**Status:** Published on both iOS and Android.
 
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/terryhyuk/piggy_log)
-[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/ca/app/id6757284836)
+**Download:**
+
+[![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/ca/app/piggy-log-money-tracker/id6757284836)
 [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.terry.piggyLog)
+
+**Project Links:** [GitHub Repository](https://github.com/terryhyuk/piggy_log) | [iOS App](https://apps.apple.com/ca/app/piggy-log-money-tracker/id6757284836) | [Android App](https://play.google.com/store/apps/details?id=com.terry.piggyLog)
 
 📑 [QA & Technical Troubleshooting Log](https://github.com/terryhyuk/piggy_log/blob/main/QA_TROUBLESHOOTING.md)
 
@@ -146,36 +149,41 @@ The application operates fully offline using SQLite, without a backend server or
 
 A mobile application designed to help knitting and crafting enthusiasts organize projects, manage patterns, and track their progress.
 
-**Key Features**
+#### Key Features
 
 - Project organization and progress tracking
 - Interactive PDF pattern workstation
 - PDF text selection and pattern analysis
 - Section-based progress tracking and row counters
+- Yarn, needle, and accessory inventory management
 - Project notes and reference links
-- Craft supply management
 - Multi-language support
 - Light and dark themes
 
-**Engineering & Development**
+#### Engineering & Development
 
-- Offline-first architecture
-- SQLite-based local data management
-- Provider state management
+- Feature-based application architecture
+- SQLite relational database design
+- Provider and Repository Pattern
+- Separation of UI, state, and data responsibilities
 - PDF viewer integration
-- Feature architecture and user workflow design
+- Offline-first workflow without account registration
 - Mobile application publishing and monetization
 
-**Published on both iOS and Android.**
+**Status:** Published on both iOS and Android.
+
+**Download:**
 
 [![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/ca/app/stitch-log-knit-tracker/id6759344785)
 [![Google Play](https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.terry.stitch_log)
+
+**Project Links:** [iOS App](https://apps.apple.com/ca/app/stitch-log-knit-tracker/id6759344785) | [Android App](https://play.google.com/store/apps/details?id=com.terry.stitch_log)
 
 > Source code is private because this is a commercial application.
 
 ---
 
-### 🌐 Personal Portfolio & Project Hub
+### 🌐 [Personal Portfolio & Project Hub](https://github.com/terryhyuk/my_portfolio)
 
 **Full-Stack Portfolio Management Application**
 
@@ -187,7 +195,7 @@ A mobile application designed to help knitting and crafting enthusiasts organize
 
 A full-stack web application designed to showcase, organize, and manage my software development projects.
 
-**Key Features**
+#### Key Features
 
 - Dynamic project showcase
 - JWT-based administrator authentication
@@ -196,17 +204,17 @@ A full-stack web application designed to showcase, organize, and manage my softw
 - Guestbook and visitor tracking
 - Application architecture and ERD documentation
 
-**Engineering & Development**
+#### Engineering & Development
 
 - React component-based frontend
 - FastAPI REST API backend
-- PostgreSQL relational database
-- Separate frontend and backend deployments
+- PostgreSQL relational database design
+- Separate frontend and backend architecture
+- Public application deployment
 
 **Deployment:** Vercel · Render · PostgreSQL · Firebase Storage
 
-[![GitHub](https://img.shields.io/badge/Source_Code-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/terryhyuk/my_portfolio)
-[![Live Website](https://img.shields.io/badge/Live_Website-000000?style=flat-square&logo=vercel&logoColor=white)](https://terryyoon.vercel.app/)
+**Project Links:** [GitHub Repository](https://github.com/terryhyuk/my_portfolio) | [Live Website](https://terryyoon.vercel.app/)
 
 ---
 
@@ -231,26 +239,35 @@ A full-stack web application designed to showcase, organize, and manage my softw
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
 
-### Architecture & Engineering
-
-- Requirements analysis and user workflow design
-- Relational database design and ERD
 - REST API development
 - JWT authentication
-- Repository pattern and MVVM
-- Provider state management
-- Component-based architecture
-- Separation of concerns
-- Local data persistence and database migration
+- Relational database design
+- Entity Relationship Diagrams (ERD)
+- Local data persistence
+- Database migration
+- Firebase Storage
+
+### Architecture & State Management
+
+- Provider State Management
+- Repository Pattern
+- MVVM Architecture
+- Component-Based Architecture
+- Feature-Based Architecture
+- Separation of Concerns
+- Requirements Analysis
+- User Flow Design
+- System Flow Design
 
 ### Testing & Quality Assurance
 
-- Manual and regression testing
-- Edge case validation
-- API testing
-- Experience with automated testing
-- Technical troubleshooting
-- QA documentation
+- Manual Testing
+- Regression Testing
+- Edge Case Testing
+- API Testing
+- Experience with Automated Testing
+- Technical Troubleshooting
+- QA Documentation
 
 ### Development & Collaboration Tools
 
@@ -261,6 +278,12 @@ A full-stack web application designed to showcase, organize, and manage my softw
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
+
+- Git branching and pull request workflows
+- Jira issue tracking and project planning
+- Technical documentation
+- AI-assisted development
+- Code review and validation
 
 ### Deployment & Distribution
 
@@ -288,6 +311,32 @@ Swift · SwiftUI · Hive · localStorage · Android Profiler · Miro · Slack
 
 ---
 
+## 💼 Professional Background
+
+### Operations Team Lead
+
+**TJOEUN Academy — Seoul, South Korea**
+
+September 2017 – June 2024
+
+- Progressed through multiple positions into an operational leadership role.
+- Collaborated with web development teams to translate business requirements into technical specifications.
+- Coordinated priorities, deadlines, and implementation progress.
+- Reviewed completed features and identified operational issues or gaps.
+- Communicated requirements and feedback between technical and non-technical teams.
+
+This experience helped me develop a product-oriented approach to software development and understand the importance of communication, requirements analysis, and practical problem-solving.
+
+---
+
+## 🎓 Education
+
+**Gwangyang Health Sciences University**
+
+Emergency Medical Technology — 3-year Diploma
+
+---
+
 ## 🧠 My Development Approach
 
 I believe software development starts with understanding the problem, not simply writing code.
@@ -298,8 +347,8 @@ My typical development process:
 2. List potential features and data requirements.
 3. Create an initial ERD and define data relationships.
 4. Explore UI design and application workflows based on the data model.
-5. Refine the design by adding or removing unnecessary elements.
-6. Plan the application architecture and API contracts.
+5. Refine the design by adding necessary elements and removing unnecessary ones.
+6. Plan the application architecture and API contracts where applicable.
 7. Implement, test, document, and deploy.
 8. Review and continuously improve the application.
 
